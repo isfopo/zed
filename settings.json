@@ -93,9 +93,9 @@
     "mode": "subtle",
     "ollama": {
       "api_url": "localhost:11434",
-      "model": "qwen2.5-coder:1.5b",
+      "model": "qwen2.5-coder:0.5b",
       "prompt_format": "qwen",
-      "max_output_tokens": 64,
+      "max_output_tokens": 32,
       "prediction_debounce": 1000,
     },
   },
