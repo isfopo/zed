@@ -2,3 +2,4 @@ embeddings/
 prompts/
 
 .tmp*
+.serena/
