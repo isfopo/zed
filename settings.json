@@ -89,13 +89,14 @@
     },
   },
   "edit_predictions": {
-    "provider": "open_ai_compatible_api",
-    "mode": "eager",
-    "open_ai_compatible_api": {
-      "api_url": "https://opencode.ai/zen/go/v1/completions",
-      "model": "deepseek-v4-flash",
-      "prompt_format": "deepseek_coder",
-      "max_output_tokens": 256,
+    "provider": "ollama",
+    "mode": "subtle",
+    "ollama": {
+      "api_url": "localhost:11434",
+      "model": "qwen2.5-coder:1.5b",
+      "prompt_format": "qwen",
+      "max_output_tokens": 64,
+      "prediction_debounce": 1000,
     },
   },
   "agent": {
